@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2024.<br>📚 I'm currently learning SQL.<br>🎯 Goals: Keep learning everything i can.<br>🎮 I like to play games, watch anime and play volleyball</p>
+<p align="left">✨ Creating bugs since 2024.<br>📚 I'm currently learning Python and AWS.<br>🎯 Goals: Keep learning everything i can.<br>🎮 I like to play games, watch anime and play volleyball</p>
 
 ###
 
